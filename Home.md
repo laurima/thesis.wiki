@@ -14,7 +14,6 @@ This wiki is created to
 So nothing is set to stone YET. If you feel something is missing or should not be here let me know!<br>
 To be clear: this is not a holy cow or a pet project of mine but a work that I want to be filled  to the brim with superb information about software project management.<br>
 If I seem like a fool with my line of thought please throw a rock or something to correct my misunderstanding.
-
 Alternatively you can contact me via github issue tracker or email H9142@student.jamk.fi.<br>
 You will be awarded with tons of internet gold and a place in the acknowledges part of the thesis.<br>
 
@@ -28,7 +27,7 @@ There is currently four main questions I'm trying to solve in this thesis:
 - How these processes or methods can be recognized, documented and transferred to other organizations, teams and individuals
 - How organization, team or individual change from one process or method to another
 
-___I'm hoping to find a company, that wants to find the answers to these questions in their organization.___
+___I'm hoping to find a company, that wants to find the answers to these questions in their organization with me.___
 
 Each chapter represents one theme I'm looking to add to the thesis. In the end of chapter there is some sources I have gathered. If you have great source(s) to suggest let me know! :)<br>
 _These chapters are the research part of the thesis._
