@@ -13,9 +13,10 @@ This wiki is created to
 
 So nothing is set to stone YET. If you feel something is missing or should not be here let me know!<br>
 To be clear: this is not a holy cow or a pet project of mine but a work that I want to be filled  to the brim with superb information about software project management.<br>
-If I seem like a fool with my line of thought please throw a rock or something to correct my misunderstanding. You will be awarded with tons of internet gold and a place in the acknowledges part of the thesis<br>
+If I seem like a fool with my line of thought please throw a rock or something to correct my misunderstanding.
 
-Alternatively you can contact me via github issue tracker or email H9142@student.jamk.fi
+Alternatively you can contact me via github issue tracker or email H9142@student.jamk.fi.<br>
+You will be awarded with tons of internet gold and a place in the acknowledges part of the thesis.<br>
 
 __Everything below is open for changes and improvements!__
 
@@ -27,7 +28,7 @@ There is currently four main questions I'm trying to solve in this thesis:
 - How these processes or methods can be recognized, documented and transferred to other organizations, teams and individuals
 - How organization, team or individual change from one process or method to another
 
-___I'm hoping to find a company, which wants to find the answers to these questions in their organization.___
+___I'm hoping to find a company, that wants to find the answers to these questions in their organization.___
 
 Each chapter represents one theme I'm looking to add to the thesis. In the end of chapter there is some sources I have gathered. If you have great source(s) to suggest let me know! :)<br>
 _These chapters are the research part of the thesis._
@@ -49,7 +50,7 @@ I'm seeing ITIL delivering most popular views and concepts for this, but am open
 ## Knowledge management
 
 Organizations most valuable asset is people working there.
-In software development world there is shortage of method and processes to deliver solutions. Every employee in organization comes with a set of principles learned from previous working place or project and the most wasteful and overlooked thing is to ignore that experience.
+In software development world there is no shortage of method and processes to deliver solutions. Every employee in organization comes with a set of principles learned from previous working place or project and the most wasteful thing is to ignore that experience.
 
 - _Nonaka, I., Takeuchi, H. 1995. The knowledge-creating company : how Japanese companies create the dynamics of innovation. New York: Oxford University Press._
 
@@ -64,14 +65,14 @@ Here I'm pondering which way is the right one to present new processes and metho
 
 ## Internal startup
 
-Concept of internal startups has been studied at large for quite a time. I have foind it disrupting traditional organization structures just enough that it allows organization to persevere and pivot their business goals at the same time.
-I must admit this is the most loose link here, but I'll keep it alive long enough to get some feedback on it.
+Concept of internal startups has been studied at large for quite a time. I have found it disrupting traditional organization structures just enough that it allows organization to persevere and pivot their business goals at the same time.
+_I must admit this is the most loose link here, but I'll keep it alive long enough to get some feedback on it._
 
 - [The Cookbook for Successful Internal Startups from DIMECC N4S research program](http://www.n4s.fi/wordpress/wp-content/uploads/2016/04/the_cookbook_for_successful_Internal_startups.pdf)
 
 ## Agile
 
-Here starts the chapters that lay out the foundation to current methods used in managing software project development teams.<br>
+Here starts the chapters that lays out the foundation to current methods used in managing software project development teams.<br>
 I think going through agile first is a good way to set starting point for methods presented later.
 
 - [Agile manifest](http://agilemanifest.org)
