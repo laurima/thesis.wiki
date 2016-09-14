@@ -74,7 +74,7 @@ _I must admit this is the most loose link here, but I'll keep it alive long enou
 Here starts the chapters that lays out the foundation to current methods used in managing software project development teams.<br>
 I think going through agile first is a good way to set starting point for methods presented later.
 
-- [Agile manifest](http://agilemanifest.org)
+- [Agile manifest](http://agilemanifesto.org/)
 - Looking for sources (there simply is too many... Which one to pick? If you have an idea please let me know!)
 
 ## Scrumban
