@@ -16,7 +16,7 @@ To be clear: this is not a holy cow or a pet project of mine but a work that I w
 If I seem like a fool with my line of thought please throw a rock or something to correct my misunderstanding.
 Alternatively you can contact me via github issue tracker or email H9142@student.jamk.fi.<br>
 You will be awarded with tons of internet gold and a place in the acknowledges part of the thesis.<br>
-[I'm testing Githubs new feature Projects to visualize progress of the thesis](https://github.com/laurima/thesis/projects)
+[I'm testing Githubs new feature Projects to visualize progress of the thesis](https://github.com/laurima/thesis/projects/1)
 
 __Everything below is open for changes and improvements!__
 
