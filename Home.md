@@ -16,6 +16,7 @@ To be clear: this is not a holy cow or a pet project of mine but a work that I w
 If I seem like a fool with my line of thought please throw a rock or something to correct my misunderstanding.
 Alternatively you can contact me via github issue tracker or email H9142@student.jamk.fi.<br>
 You will be awarded with tons of internet gold and a place in the acknowledges part of the thesis.<br>
+[I'm testing Githubs new feature Projects to visualize progress of the thesis](https://github.com/laurima/thesis/projects)
 
 __Everything below is open for changes and improvements!__
 
@@ -55,7 +56,7 @@ In software development world there is no shortage of method and processes to de
 
 ## Change management vs leadership vs mentoring
 
-This is the part when employee who has worked with certain methods for years is being convinced to change the methdod, habbits and a way of (work)life. Its rough, messy and usually ends up back to old habbits in a few months.
+This is the part when employee who has worked with certain methods for years is being convinced to change the methdod, habbits and a way of (work)life. It's rough, messy and usually ends up back to old habbits in a few months.
 Here I'm pondering which way is the right one to present new processes and methods.
 
 - _Cialdini, R. 2006. Influence: The Psychology of Persuasion. Harper Business, Revised edition_
